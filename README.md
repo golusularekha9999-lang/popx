@@ -1,16 +1,22 @@
-# React + Vite
+# PopX Onboarding App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A pixel-perfect, highly responsive mobile onboarding flow built from scratch using React, React Router DOM, and custom CSS positioning. This project features a centered mobile viewport simulation layout designed primarily for desktop evaluation.
 
-Currently, two official plugins are available:
+## 🚀 Live Links
+ **Live Demo (Vercel):** [Replace with your Vercel URL later]
+  **GitHub Repository:** https://github.com/golusularekha9999-lang/popx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📱 Features Included
+  **Mobile Viewport Frame:** Centered mobile app canvas interface on desktop browser views.
+  **Seamless Single Page Transitions:** Clean view mutations handled purely through `react-router-dom` workflows.
+  **Custom Floating Border Labels:** Tailored outline inputs designed to closely mimic standard Adobe XD design mockups.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack Built With
+ **React.js** (Functional Component Archetype)
+ **React Router DOM v6** (Client-side Routing mechanics)
+ **Vanilla CSS** (Flexbox models, Absolute relative anchor properties)
+ **Vite** (Build tool compilation)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔧 How To Run Locally
+git clone [https://github.com/golusularekha9999-lang/popx.git](https://github.com/golusularekha9999-lang/popx.git)
